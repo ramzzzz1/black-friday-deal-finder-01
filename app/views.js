@@ -102,12 +102,12 @@ export function listShell({ categories, stores, counts }) {
     </div>
     <p class="result-line" id="result-line"></p>
   </section>
+  <main class="grid" id="grid"></main>
   <section class="chart-wrap" aria-label="Discount depth by category">
     <h2>How deep are the verified cuts?</h2>
     <p class="chart-note">Median verified discount per category, computed from the verified deals on this page only. Categories with no verified deal are left out — no invented numbers.</p>
     <div id="chart"></div>
   </section>
-  <main class="grid" id="grid"></main>
   <section class="howto" aria-label="How we verify">
     <h2>How every price was verified</h2>
     <p>Every deal on this page was found and checked by the agent on 28 November 2026. Prices move during sale week, so each card carries the exact time its price was checked and where it was read.</p>

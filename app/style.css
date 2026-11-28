@@ -53,7 +53,7 @@ a:visited { color: #5a3d7a; }
 
 #app { max-width: 1180px; margin: 0 auto; padding: 0 20px 40px; }
 
-.masthead { text-align: center; padding: 28px 0 10px; border-bottom: 1px solid var(--rule); }
+.masthead { text-align: center; padding: 14px 0 8px; border-bottom: 1px solid var(--rule); }
 .kicker {
   margin: 0 0 6px;
   font: 600 12px/1.4 system-ui, sans-serif;
@@ -63,7 +63,7 @@ a:visited { color: #5a3d7a; }
 }
 .masthead h1 {
   margin: 0;
-  font-size: clamp(44px, 7vw, 84px);
+  font-size: clamp(40px, 6vw, 64px);
   line-height: 0.95;
   font-weight: 900;
   letter-spacing: -0.01em;
@@ -87,7 +87,7 @@ a:visited { color: #5a3d7a; }
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   gap: 12px;
-  padding: 18px 0;
+  padding: 12px 0;
   border-bottom: 1px solid var(--rule);
 }
 .stat { text-align: center; }
@@ -262,7 +262,12 @@ footer p { margin: 6px 0; }
 @media (max-width: 600px) {
   body { font-size: 16px; }
   .grid { grid-template-columns: 1fr; }
-  .stats { grid-template-columns: repeat(2, 1fr); }
+  .stats { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .stat-num { font-size: 22px; }
+  .ticker { display: none; }
+  .masthead { padding: 8px 0 6px; }
+  .masthead h1 { font-size: 40px; }
+  .tagline { font-size: 16px; margin: 6px auto 2px; }
   .search-row { grid-template-columns: 1fr; }
   .howto-cols { grid-template-columns: 1fr; }
   .detail dl { grid-template-columns: 1fr; gap: 0; }

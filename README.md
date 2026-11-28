@@ -7,7 +7,7 @@ each deal is really a deal.
 
 ## What it is
 
-- **49 deals** across 15 categories and 7 stores (Amazon, Best Buy, Walmart,
+- **49 deals** across 15 categories and 6 stores (Amazon, Best Buy, Walmart,
   Target, Dell, Woot).
 - **20 Verified discounts**: sale price and usual price both read from a source
   naming the store, confirmed by at least two independent reads (or read
