@@ -1,5 +1,9 @@
 # The Deal Gazette — Black Friday & Cyber Monday deal finder
 
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/ramzzzz1/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/ramzzzz1/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
 A static deal-finder site of real Black Friday and Cyber Monday deals, each
 found and checked by the agent on 28 November 2026, with the store link, sale
 price, usual price, discount and check time — plus an honest signal of whether
@@ -58,3 +62,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 - `app/style.css` — broadsheet design: cream paper, near-black ink
 - `screenshots/` — real renders of the site in a browser
 - `BUILDLOG.md` — the verification log for every deal
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=wrqv78bj&utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards</sub>
